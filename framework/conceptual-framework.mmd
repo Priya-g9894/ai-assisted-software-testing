@@ -1,0 +1,18 @@
+flowchart TD
+    A[Software Requirement] --> B[AI-Assisted Generation]
+    B --> C1[Positive Scenarios]
+    B --> C2[Negative Scenarios]
+    B --> C3[Edge / Boundary Scenarios]
+    C1 --> D[Human Review]
+    C2 --> D
+    C3 --> D
+    D --> E1[Relevant & Useful]
+    D --> E2[Duplicate / Low Value]
+    D --> E3[Incorrect / Unsupported]
+    E1 --> F[Test Execution]
+    E2 --> G[Modify or Reject]
+    E3 --> G
+    G --> F
+    F --> H[Results / Defects]
+    H --> I[Feedback]
+    I --> J[Improved Test Artefacts]

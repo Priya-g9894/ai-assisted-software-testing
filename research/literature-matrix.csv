@@ -1,0 +1,5 @@
+Source,Year,Focus,Relevance to Project,Key themes
+Wang et al.,2024,LLMs in software testing,Direct foundation,Test preparation; program repair; prompting; challenges
+Hou et al.,2024,LLMs for software engineering,Broad foundation,Software quality assurance; applications; evaluation; challenges
+Tasarsu et al.,2026,LLM-based test case generation,Direct focus,Datasets; preprocessing; postprocessing; evaluation; integration
+Ouédraogo et al.,2024,Large-scale LLM test generation study,Empirical foundation,Correctness; understandability; coverage; test smells
