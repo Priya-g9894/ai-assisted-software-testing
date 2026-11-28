@@ -14,6 +14,12 @@ Software testing requires testers to understand requirements, identify positive 
 
 The purpose of this project is to organise these ideas into a simple human-AI collaboration framework that can be understood from a practical software-testing perspective.
 
+## Problem Statement
+
+AI can help software testers generate test cases, but the generated test cases may not always be correct or complete. They may include duplicate scenarios or miss important test conditions. Testers still need to review and verify these test cases before using them.
+
+This project aims to understand how AI and human testers can work together and proposes a conceptual framework to support this process.
+
 ## Research Questions
 
 - **RQ1:** How are AI and LLMs being applied to software testing activities?
